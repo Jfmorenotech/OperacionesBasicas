@@ -15,6 +15,9 @@
             Multiplicacion multiplicacion = new Multiplicacion();
             MostrarResultado(primerValor, segundoValor, multiplicacion);
 
+            Division division = new Division();
+            MostrarResultado(primerValor, segundoValor, division);
+
         }
 
         static void MostrarResultado(decimal a, decimal b, OBAbstracta operacion)
